@@ -1,7 +1,7 @@
 # 🏷️ About
 The contents of this page list the Minecraft tags used in the mod and what they are related to in their uses.
 
-# Block Tags
+# 🧱 Block Tags
 ### forecaster:crops
 - Used to determine what blocks should spawn a crop target entity.
 - Required for crop advanced crop mechanics.
@@ -27,7 +27,7 @@ The contents of this page list the Minecraft tags used in the mod and what they 
 - Gives the advancement Weather Signal when the block is placed.
 - Allows support for testing from other mods.
 
-# Item Tags
+# 💎 Item Tags
 ### forecaster:amethyst_shard
 - Contains the tag c:gems/amethyst
 - Used in the television recipe.
