@@ -1,5 +1,5 @@
 # About
-This mod has a few status effects that are applied from specific conditions.
+Below is a list of status effect that are in the forecaster mod.
 ### Effects
 - [Soaked](https://github.com/northwesttrees-gaming/Forecaster/wiki/Soaked-Effect)
 - [Soaked Cure](https://github.com/northwesttrees-gaming/Forecaster/wiki/Soaked-Cure-Effect)
