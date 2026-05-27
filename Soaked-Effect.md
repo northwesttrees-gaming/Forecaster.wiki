@@ -13,7 +13,7 @@ There are a few conditions in order for this effect to happen.
 3. The player is not already sick.
 4. The world is raining (it can also rain during thundering).
 5. The player is not soaked already.
-6. The player does not have a soaked cure effect.
+6. The player does not have a [soaked cure effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Soaked-Cure-Effect).
 7. There is not a block above the player.
 8. The player can see the sky.
 9. The player is not wearing a full set of armor that is tagged with the "forecaster:rain_gear" tag.
@@ -32,7 +32,7 @@ Depending on the difficulty will depend on how long the player will have until t
 ### Preventatives
 There are a few things the player can do to avoid getting soaked.
 
-1. Have the soaked cure effect, this is obtained from the Potion of Wetness, when the player already has the soaked effect.
+1. Have the [soaked cure effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Soaked-Cure-Effect), this is obtained from the Potion of Dryness, when the player already has the soaked effect.
 2. Stay under blocks such as in caves, or structures until the rain/thunder has passed.
 3. Wear a full set of rain gear as armor this will prevent you from getting soaked.
 
