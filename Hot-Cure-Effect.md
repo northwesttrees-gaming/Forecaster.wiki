@@ -1,5 +1,5 @@
 # About The Effect
-This [status effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Status-Effects) has two modes that depend on if the player has the hot effect or not.
+This [status effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Status-Effects) has two modes that depend on if the player has the [hot effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect) or not.
 
 ### Player Is Hot
 If the player has the [hot effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect), the [hot effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect) will be removed when the hot cure is applied.
