@@ -38,6 +38,9 @@ The contents of this page list the Minecraft tags used in the mod and what they 
 ### forecaster:chili_peper_seeds
 - The item that drops when the player breaks grass or ferns.
 
+### forecaster:chili_peppers
+- Used in spicy kabob recipes.
+
 ### forecaster:cocoa
 - Used in the cocoa ice cream recipe.
 
