@@ -22,7 +22,14 @@ This effect can only be gained when the game difficulty is easy, normal or hard.
 There is only two conditions to get this effect.
 
 1. The game difficulty is not peaceful.
-2. The player does not have the sick cure effect.
+2. The player does not have the [sick cure effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Sick-Cure-Effect).
+
+### Preventions
+To prevent getting sick the player can eat chicken noodle soup, which will give a passive cure effect.
+If the player does not have the sick effect, this will still work unlike potions.
+
+The other thing a player can do after the fact is drink a potion of immunity this will remove the effect if the player is already sick.
+If the potion of immunity is taken before the player is stick this will result in them becoming sick.
 
 ### After The Effect Expires
 Depending on the game difficulty will depend on how much health is removed.
