@@ -1,4 +1,4 @@
-# About
+# 🏷️ About
 The contents of this page list the Minecraft tags used in the mod and what they are related to in their uses.
 
 # Block Tags
