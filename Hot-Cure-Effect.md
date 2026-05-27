@@ -2,10 +2,10 @@
 This [status effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Status-Effects) has two modes that depend on if the player has the hot effect or not.
 
 ### Player Is Hot
-If the player is hot, the hot effect will be removed when the cure is applied.
+If the player has the [hot effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect), the [hot effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect) will be removed when the hot cure is applied.
 
 ### Player Is Not Hot
-If the player does not have the hot effect and the game difficulty is not peaceful, then the hot effect will be applied to the player.
+If the player does not have the [hot effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect) and the game difficulty is not peaceful, then the [hot effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect) will be applied to the player.
 
 The duration will depend on the game difficulty.
 - Peaceful: Effect won't happen.
