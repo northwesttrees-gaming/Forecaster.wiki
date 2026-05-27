@@ -1,6 +1,6 @@
-# About
+# ✨ About
 Below is a list of status effect that are in the forecaster mod.
-### Effects
+### Pages
 - [Soaked](https://github.com/northwesttrees-gaming/Forecaster/wiki/Soaked-Effect)
 - [Soaked Cure](https://github.com/northwesttrees-gaming/Forecaster/wiki/Soaked-Cure-Effect)
 - [Cold](https://github.com/northwesttrees-gaming/Forecaster/wiki/Cold-Effect)
