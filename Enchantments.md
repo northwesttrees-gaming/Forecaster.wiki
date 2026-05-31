@@ -50,6 +50,6 @@ Prevents you from getting the the sick status effect.
 | Mod support tag: | forcaster:enchantments/immunity |
 
 # 📜 Notes
-- Any enchantments in the forecaster:enchantments/fortitude tag will work the same as the fortitude enchantment.
-- Any enchantments in the forecaster:enchantments/dryness tag will work the same as the dryness enchantment.
-- Any enchantments in the forecaster:enchantments/immunity tag will work the same as the immunity enchantment.
+- Any enchantments in the `forecaster:enchantments/fortitude` tag will work the same as the fortitude enchantment.
+- Any enchantments in the `forecaster:enchantments/dryness` tag will work the same as the dryness enchantment.
+- Any enchantments in the `forecaster:enchantments/immunity` tag will work the same as the immunity enchantment.
