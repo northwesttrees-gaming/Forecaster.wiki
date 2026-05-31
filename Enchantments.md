@@ -1,4 +1,4 @@
-# 📗 Fortitude
+# <img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/4c0209a2-2cf5-492d-8d65-3c2d5d5bf553" /> Fortitude
 Prevents you from getting the hot or cold status effects.
 | Setting | Value |
 | --- | --- |
@@ -15,7 +15,7 @@ Prevents you from getting the hot or cold status effects.
 | Can it appear in villager trades? | Yes |
 | Mod support tag: | forcaster:enchantments/fortitude |
 
-# 💦 Dryness
+# <img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/94e2f6ea-e1a9-4e7b-b998-0422614dcfb8" /> Dryness
 Prevents you from getting the soaked status effect.
 | Setting | Value |
 | --- | --- |
@@ -32,7 +32,7 @@ Prevents you from getting the soaked status effect.
 | Can it appear in villager trades? | Yes |
 | Mod support tag: | forcaster:enchantments/dryness |
 
-# 💖 Immunity
+# <img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/25f86579-99f2-43ec-a905-5037a38f92da" /> Immunity
 Prevents you from getting the the sick status effect.
 | Setting | Value |
 | --- | --- |
