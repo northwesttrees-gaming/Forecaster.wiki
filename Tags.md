@@ -2,6 +2,13 @@
 The contents of this page list the Minecraft tags used in the mod and what they are related to in their uses.
 
 # 🧱 Block Tags
+### forecaster:can_grow_from_pollen
+- Any blocks in this tag that has a blockstate called age with the value less than 7 will be pollenated from entities.
+- Blocks in this tag have a 1 in 400 chance each entity tick to be pollinated.
+- Crop target entity must be simulated in order for pollination to happen.
+- See forecaster:entities_that_spread_pollen for more information for custom entities.
+- Adds support for custom crops to be pollenated.
+
 ### forecaster:crops
 - Used to determine what blocks should spawn a crop target entity.
 - Required for crop advanced crop mechanics.
@@ -18,14 +25,31 @@ The contents of this page list the Minecraft tags used in the mod and what they 
 
 ### forecaster:televisions
 - Blocks in this tag when right-clicked will open the forecast screen.
-- Gives the advancement Weather Channel when block right clicked.
+- Gives the advancement Weather Channel when you check the forecast.
 - Gives the advancement New Furniture when the block is placed.
 - Allows support for testing from other mods.
 
-### forecaster:televisions
-- Blocks in this tag when right-clicked toggle it's broadcasting NBT on or off.
+### forecaster:weather_radios
 - Gives the advancement Weather Signal when the block is placed.
 - Allows support for testing from other mods.
+
+# 📗 Enchantment Tags
+### forecaster:enchantments/fortitude
+- Any armor in this tag will give immunity to hot and cold status effects.
+
+### forecaster:enchantments/dryness
+- Any armor in this tag will give immunity to the soaked status effect.
+
+### forecaster:enchantments/immunity
+- Any armor in this tag will give immunity to the sick status effect.
+
+# 🐷 Entity Tags
+### forecaster:entities_that_spread_pollen
+- Any entity that is in this tag with a entity logic NeoForgeData NBT tag called `HasNectar` of a value of true will have a chance to spread pollen to crops.
+- Any entity that is in this tag with entity data `HasNectar` with a 1b value will like bees with pollen will have a chance to spread pollen to crops.
+- The entity bust be no higher than 5 blocks above the base of the crop to grow.
+- Happy villager particles will spawn at the base of the crop when pollenated.
+- Crop age will increase by 1 when pollenated.
 
 # 💎 Item Tags
 ### forecaster:amethyst_shard
