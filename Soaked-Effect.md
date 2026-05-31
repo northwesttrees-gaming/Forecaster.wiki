@@ -35,21 +35,18 @@ There are a few things the player can do to avoid getting soaked.
 1. Have the [soaked cure effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Soaked-Cure-Effect), this is obtained from the Potion of Dryness, when the player already has the soaked effect.
 2. Stay under blocks such as in caves, or structures until the rain/thunder has passed.
 3. Wear a full set of rain gear as armor this will prevent you from getting soaked.
+4. Have at least one armor piece with the fortitude enchantment on it.
 
 ### When It Expires
-If the player does not cure the effect before the soaked effect expires the player will get sick. But there is a catch.
+If the player does not take preventative measures of becoming sick they will get the sick level 1 effect.
 
 1. The difficulty is not peaceful.
 2. The player must not be in creative.
-3. The player must not have the soaked cure effect.
-4. The player must not have the sick cure effect.
+3. The player must not have the sick cure effect.
+4. The player must not have any armor piece with immunity enchantment on it.
   
-If these conditions are met then the player will get sick based if the weather is thundering or just raining.
+The duration of becoming sick depends on the difficulty.
 
-- If the weather is thundering then the player will get a level 2 effect of sickness.
-- If the weather is just raining then the player will get a level 1 effect of sickness.
-
-Depending on the game difficulty the player will have a specific duration of time to deal with the sickness effect.
 - Peaceful: Effect won't happen.
 - Easy: 10 minutes
 - Normal: 5 minutes
