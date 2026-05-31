@@ -1,3 +1,9 @@
+# <img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/c302c8bf-eee1-4d4b-a199-2f0f1fc5e45e" /> About Enchantments
+You can find some new enchantments when exploring your worlds, these enchantments are a powerful way to prevent some [status effects](https://github.com/northwesttrees-gaming/Forecaster/wiki/Status-Effects) from happening like sick, cold, hot and soaked effects.  
+  
+Only one armor piece needs to have the enchantment on it to prevent you from getting the effect.
+
+
 # <img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/4c0209a2-2cf5-492d-8d65-3c2d5d5bf553" /> Fortitude
 Prevents you from getting the hot or cold status effects.
 | Setting | Value |
