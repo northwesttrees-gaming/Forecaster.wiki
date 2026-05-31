@@ -1,4 +1,4 @@
-# <img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/b1ae381d-e555-475b-8b05-1761fba198fc" /> About
+# <img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/b1ae381d-e555-475b-8b05-1761fba198fc" /> About Potions
 We have added a few kinds of potions both that can be used as weapons and cures for [status effects](https://github.com/northwesttrees-gaming/Forecaster/wiki/Status-Effects). We have listed more information about each potion item below. Potions are not just drinkable, but support splash, lingering, and tipped arrows forms too.
 
 # <img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/295715c5-faec-4d84-803d-e51c6545d3c5" /> Potion of Coldness
