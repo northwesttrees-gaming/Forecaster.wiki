@@ -41,7 +41,7 @@ Players can avoid getting hot by doing one of the following things.
 4. Have at least one armor piece with the fortitude enchantment on it.
 
 ### When It Expires
-If the player does not take preventative measures of becoming sick they will get the sick effect.
+If the player does not take preventative measures of becoming sick they will get the sick level 1 effect.
 
 1. The difficulty is not peaceful.
 2. The player must not be in creative.
