@@ -13,6 +13,7 @@ Prevents you from getting the hot or cold status effects.
 | Is this enchantment a curse? | No |
 | Can it generate in loot tables? | Yes |
 | Can it appear in villager trades? | Yes |
+| Mod support tag: | forcaster:enchantments/fortitude |
 
 # 💦 Dryness
 Prevents you from getting the soaked status effect.
@@ -29,6 +30,7 @@ Prevents you from getting the soaked status effect.
 | Is this enchantment a curse? | No |
 | Can it generate in loot tables? | Yes |
 | Can it appear in villager trades? | Yes |
+| Mod support tag: | forcaster:enchantments/dryness |
 
 # 💖 Immunity
 Prevents you from getting the the sick status effect.
@@ -45,3 +47,4 @@ Prevents you from getting the the sick status effect.
 | Is this enchantment a curse? | No |
 | Can it generate in loot tables? | Yes |
 | Can it appear in villager trades? | Yes |
+| Mod support tag: | forcaster:enchantments/immunity |
