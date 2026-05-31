@@ -1,4 +1,4 @@
-# 🌡️ Fortitude
+# 📗 Fortitude
 Prevents you from getting the hot or cold status effects.
 | Setting | Value |
 | --- | --- |
