@@ -38,6 +38,7 @@ Players can avoid getting hot by doing one of the following things.
 1. Staying in a sealed room no larger than 32x32x32 blocks with a maximum of 32768 of air blocks.
 2. Eat cold foods such as ice cream this will give the [hot cure effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Cure-Effect).
 3. Wear a full set of hot gear armor which can prevent you from getting hot.
+4. Have at least one armor piece with the fortitude enchantment on it.
 
 ### When It Expires
 If the player does not take preventative measures of becoming sick they will get the sick effect.
@@ -45,6 +46,7 @@ If the player does not take preventative measures of becoming sick they will get
 1. The difficulty is not peaceful.
 2. The player must not be in creative.
 3. The player must not have the sick cure effect.
+4. The player must not have any armor piece with immunity enchantment on it.
 
 The duration of becoming sick depends on the difficulty.
 
