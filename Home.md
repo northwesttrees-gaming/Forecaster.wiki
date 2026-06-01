@@ -2,6 +2,7 @@
 Here you can find official documentation about our forecaster mod.
 ### Wiki Pages
 - 📗 [Enchantments](https://github.com/northwesttrees-gaming/Forecaster/wiki/Enchantments)
+- 🍴 [Food](https://github.com/northwesttrees-gaming/Forecaster/wiki/Food)
 - 🧪 [Potions](https://github.com/northwesttrees-gaming/Forecaster/wiki/Potions)
 - ✨ [Status Effects](https://github.com/northwesttrees-gaming/Forecaster/wiki/Status-Effects)
 - 🏷️ [Tags](https://github.com/northwesttrees-gaming/Forecaster/wiki/Tags)
