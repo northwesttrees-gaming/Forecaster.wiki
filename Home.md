@@ -1,6 +1,6 @@
 # Welcome to the Forecaster wiki!
 Here you can find official documentation about our forecaster mod.
-### Wiki Pages
+## Category Pages
 - 📗 [Enchantments](https://github.com/northwesttrees-gaming/Forecaster/wiki/Enchantments)
 - 🍴 [Food](https://github.com/northwesttrees-gaming/Forecaster/wiki/Food)
 - 🧪 [Potions](https://github.com/northwesttrees-gaming/Forecaster/wiki/Potions)
