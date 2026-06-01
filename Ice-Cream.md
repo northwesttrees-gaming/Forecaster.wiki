@@ -1,4 +1,4 @@
-# 🍴 Cooked Kabobs
+# 🍴 Ice Cream
 This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaster/wiki/Food) in our mod. It can remove the [hot status effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect).
 
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/927eaab0-ada3-4a35-bc5e-c4905849d7ab" /> Cocoa Ice Cream
