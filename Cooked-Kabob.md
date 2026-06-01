@@ -1,0 +1,67 @@
+# <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/4586e80d-6890-461d-8f73-78dbb708611c" /> Cooked Beef Kabob
+- Crafted using Raw Kabobs in a furnace, smoker, or campfire.
+- This is a meat item that can be eaten or fed to wolfs.
+- It's a food source but does not remove any status effects.
+  
+| Setting | Value |
+| --- | --- |
+| Stack size | 64 |
+| Item animation | Eating |
+| Item use duration | 32 |
+| Nutritional value | 8 |
+| Saturation | 12.8 |
+| Is a food item? | True |
+| Is meat item? | True |
+| Is always edible? | False |
+| Eating item result | minecraft:stick |
+
+# <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/79d32991-c8dc-4f90-83bb-dda8e780b673" /> Cooked Chicken Kabob
+- Crafted using Raw Kabobs in a furnace, smoker, or campfire.
+- This is a meat item that can be eaten or fed to wolfs.
+- It's a food source but does not remove any status effects.
+  
+| Setting | Value |
+| --- | --- |
+| Stack size | 64 |
+| Item animation | Eating |
+| Item use duration | 32 |
+| Nutritional value | 6 |
+| Saturation | 7.2 |
+| Is a food item? | True |
+| Is meat item? | True |
+| Is always edible? | False |
+| Eating item result | minecraft:stick |
+
+# <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/a91b5a86-6e23-4400-85c3-9f9609a107e2" /> Cooked Mutton Kabob
+- Crafted using Raw Kabobs in a furnace, smoker, or campfire.
+- This is a meat item that can be eaten or fed to wolfs.
+- It's a food source but does not remove any status effects.
+  
+| Setting | Value |
+| --- | --- |
+| Stack size | 64 |
+| Item animation | Eating |
+| Item use duration | 32 |
+| Nutritional value | 6 |
+| Saturation | 9.6 |
+| Is a food item? | True |
+| Is meat item? | True |
+| Is always edible? | False |
+| Eating item result | minecraft:stick |
+
+# <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/d634d67e-cdb0-440f-8563-f54e2122a653" /> Cooked Pork Kabob
+- Crafted using Raw Kabobs in a furnace, smoker, or campfire.
+- This is a meat item that can be eaten or fed to wolfs.
+- It's a food source but does not remove any status effects.
+  
+| Setting | Value |
+| --- | --- |
+| Stack size | 64 |
+| Item animation | Eating |
+| Item use duration | 32 |
+| Nutritional value | 8 |
+| Saturation | 12.8 |
+| Is a food item? | True |
+| Is meat item? | True |
+| Is always edible? | False |
+| Eating item result | minecraft:stick |
