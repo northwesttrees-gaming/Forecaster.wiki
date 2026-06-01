@@ -18,6 +18,9 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is always edible? | False |
 | Eating item result | None |
 
+### Mod Support
+- Item tag: `forecaster:cocoa_ice_cream`
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/0ff9653f-5cb1-4810-8a1e-58ef5a06fba0" /> Glow Berry Ice Cream
 - Crafted at the crafting table.
 - Requires 1 wheat, 1 glow berry, and 1 snowball.
@@ -35,6 +38,9 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is always edible? | False |
 | Eating item result | None |
 
+### Mod Support
+- Item tag: `forecaster:glow_berry_ice_cream`
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/bfb4086b-e3b3-47c7-9c9c-7995e3c15f5f" /> Sweet Berry Ice Cream
 - Crafted at the crafting table.
 - Requires 1 wheat, 1 sweet berry, and 1 snowball.
@@ -51,3 +57,6 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is meat item? | True |
 | Is always edible? | False |
 | Eating item result | None |
+
+### Mod Support
+- Item tag: `forecaster:sweet_berry_ice_cream`
