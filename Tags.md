@@ -59,6 +59,9 @@ The contents of this page list the Minecraft tags used in the mod and what they 
 ### forecaster:bowl
 - Used in the chicken noodle soup recipe.
 
+### forecaster:chicken_noodle_soup
+- Used for mod support.
+
 ### forecaster:chili_peper_seeds
 - The item that drops when the player breaks grass or ferns.
 
