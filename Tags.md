@@ -68,6 +68,9 @@ The contents of this page list the Minecraft tags used in the mod and what they 
 ### forecaster:cocoa
 - Used in the cocoa ice cream recipe.
 
+### forecaster:cocoa_ice_cream
+- Used for cross mod support.
+
 ### forecaster:cooked_beef_kabob
 - Used in the spicy beef kabob recipe.
 
@@ -90,6 +93,9 @@ The contents of this page list the Minecraft tags used in the mod and what they 
 
 ### forecaster:glow_berries
 - Used in the glow berry ice cream recipe.
+
+### forecaster:glow_berry_ice_cream
+- Used for cross mod support.
 
 ### forecaster:planks
 - Contains the tag minecraft:planks.
@@ -150,6 +156,9 @@ The contents of this page list the Minecraft tags used in the mod and what they 
 
 ### forecaster:sweet_berries
 - Used in the sweet berry ice cream recipe.
+
+### forecaster:sweet_berry_ice_cream
+- Used for cross mod support.
 
 ### forecaster:televisions
 - Gives the advancement Television Plus when the item is crafted.
