@@ -19,6 +19,9 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is always edible? | False |
 | Eating item result | minecraft:stick |
 
+### Mod Support
+- Item tag: `forecaster:raw_beef_kabob`
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/15e5947e-5d9d-4fbb-85c0-91c7f9796499" /> Raw Chicken Kabob
 - Crafted at the crafting table.
 - Requires 1 stick and 1 raw meat of the same type.
@@ -38,6 +41,9 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is always edible? | False |
 | Eating item result | minecraft:stick |
 
+### Mod Support
+- Item tag: `forecaster:raw_chicken_kabob`
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/4fbed7d5-9440-46ad-b812-44464998a75e" /> Raw Mutton Kabob
 - Crafted at the crafting table.
 - Requires 1 stick and 1 raw meat of the same type.
@@ -56,6 +62,9 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is always edible? | False |
 | Eating item result | minecraft:stick |
 
+### Mod Support
+- Item tag: `forecaster:raw_mutton_kabob`
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/9ef2c52c-cf52-4d04-a54a-0312604baedd" /> Raw Pork Kabob
 - Crafted at the crafting table.
 - Requires 1 stick and 1 raw meat of the same type.
@@ -73,3 +82,6 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is meat item? | True |
 | Is always edible? | False |
 | Eating item result | minecraft:stick |
+
+### Mod Support
+- Item tag: `forecaster:raw_pork_kabob`
