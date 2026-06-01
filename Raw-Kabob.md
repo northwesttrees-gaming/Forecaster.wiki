@@ -1,3 +1,6 @@
+# 🍴 Cooked Kabobs
+This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaster/wiki/Food) in our mod. It does not remove any [status effects](https://github.com/northwesttrees-gaming/Forecaster/wiki/Status-Effects).
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/17f35861-ceae-4c77-816a-c8a95e7ede94" /> Raw Beef Kabob
 - Can be crafted with one raw meat of the same type and one stick.  
 - This is a meat item that can be eaten or fed to wolfs.  
