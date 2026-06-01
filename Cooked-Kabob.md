@@ -6,6 +6,7 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 - Requires 1 [Raw Kabobs](https://github.com/northwesttrees-gaming/Forecaster/wiki/Raw-Kabob) of the same meat type.
 - Can be fed to wolves without any ill effect.
 - It's a food source but does not remove any status effects.
+- Can be further processed.
   
 | Setting | Value |
 | --- | --- |
@@ -24,6 +25,7 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 - Requires 1 [Raw Kabobs](https://github.com/northwesttrees-gaming/Forecaster/wiki/Raw-Kabob) of the same meat type.
 - Can be fed to wolves without any ill effect.
 - It's a food source but does not remove any status effects.
+- Can be further processed.
   
 | Setting | Value |
 | --- | --- |
@@ -42,6 +44,7 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 - Requires 1 [Raw Kabobs](https://github.com/northwesttrees-gaming/Forecaster/wiki/Raw-Kabob) of the same meat type.
 - Can be fed to wolves without any ill effect.
 - It's a food source but does not remove any status effects.
+- Can be further processed.
   
 | Setting | Value |
 | --- | --- |
@@ -60,6 +63,7 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 - Requires 1 [Raw Kabobs](https://github.com/northwesttrees-gaming/Forecaster/wiki/Raw-Kabob) of the same meat type.
 - Can be fed to wolves without any ill effect.
 - It's a food source but does not remove any status effects.
+- Can be further processed.
   
 | Setting | Value |
 | --- | --- |
