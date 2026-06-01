@@ -1,3 +1,6 @@
+# 🍴 Cooked Kabobs
+This is a type of [food item]() in our mod. It does not remove any [status effects]().
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/4586e80d-6890-461d-8f73-78dbb708611c" /> Cooked Beef Kabob
 - Crafted using Raw Kabobs in a furnace, smoker, or campfire.
 - This is a meat item that can be eaten or fed to wolfs.
