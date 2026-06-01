@@ -1,5 +1,8 @@
 # 🍴 About Food
-We have added food to this mod to help player manage some of the effect brought on by weather and events. Some food can be crafted while other food has more complex recipes. Spicy food will remove the cold status effect. Cold food will remove the hot status effect. Chicken Noodle Soup will remove the sick status effect.
+We have added food to this mod to help player manage some of the effect brought on by weather and events. Some food can be crafted while other food has more complex recipes. 
+- Spicy food will remove the [cold status effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Cold-Effect). 
+- Cold food will remove the [hot status effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Hot-Effect). 
+- Chicken Noodle Soup will remove the [sick status effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Sick-Effect).
 
 ## Pages
 - <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/63cfa0e7-adf3-491f-a57d-ff7d7f7b838f" /> [Soups](https://github.com/northwesttrees-gaming/Forecaster/wiki/Soups)
