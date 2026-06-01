@@ -1,8 +1,8 @@
 # 🍴 Cooked Kabobs
-This is a type of [food item]() in our mod. It does not remove any [status effects]().
+This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaster/wiki/Food) in our mod. It does not remove any [status effects](https://github.com/northwesttrees-gaming/Forecaster/wiki/Status-Effects).
 
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/4586e80d-6890-461d-8f73-78dbb708611c" /> Cooked Beef Kabob
-- Crafted using Raw Kabobs in a furnace, smoker, or campfire.
+- Crafted using [Raw Kabobs](https://github.com/northwesttrees-gaming/Forecaster/wiki/Raw-Kabob) in a furnace, smoker, or campfire.
 - This is a meat item that can be eaten or fed to wolfs.
 - It's a food source but does not remove any status effects.
   
@@ -19,7 +19,7 @@ This is a type of [food item]() in our mod. It does not remove any [status effec
 | Eating item result | minecraft:stick |
 
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/79d32991-c8dc-4f90-83bb-dda8e780b673" /> Cooked Chicken Kabob
-- Crafted using Raw Kabobs in a furnace, smoker, or campfire.
+- Crafted using [Raw Kabobs](https://github.com/northwesttrees-gaming/Forecaster/wiki/Raw-Kabob) in a furnace, smoker, or campfire.
 - This is a meat item that can be eaten or fed to wolfs.
 - It's a food source but does not remove any status effects.
   
@@ -36,7 +36,7 @@ This is a type of [food item]() in our mod. It does not remove any [status effec
 | Eating item result | minecraft:stick |
 
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/a91b5a86-6e23-4400-85c3-9f9609a107e2" /> Cooked Mutton Kabob
-- Crafted using Raw Kabobs in a furnace, smoker, or campfire.
+- Crafted using [Raw Kabobs](https://github.com/northwesttrees-gaming/Forecaster/wiki/Raw-Kabob) in a furnace, smoker, or campfire.
 - This is a meat item that can be eaten or fed to wolfs.
 - It's a food source but does not remove any status effects.
   
@@ -53,7 +53,7 @@ This is a type of [food item]() in our mod. It does not remove any [status effec
 | Eating item result | minecraft:stick |
 
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/d634d67e-cdb0-440f-8563-f54e2122a653" /> Cooked Pork Kabob
-- Crafted using Raw Kabobs in a furnace, smoker, or campfire.
+- Crafted using [Raw Kabobs](https://github.com/northwesttrees-gaming/Forecaster/wiki/Raw-Kabob) in a furnace, smoker, or campfire.
 - This is a meat item that can be eaten or fed to wolfs.
 - It's a food source but does not remove any status effects.
   
