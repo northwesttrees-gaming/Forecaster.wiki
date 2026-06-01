@@ -1,4 +1,4 @@
-# 🍴 Cooked Kabobs
+# 🍴 Spicy Kabobs
 This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaster/wiki/Food) in our mod. This food will remove the [cold effect](https://github.com/northwesttrees-gaming/Forecaster/wiki/Cold-Effect) from player. Wolfs fed this food will not have the effect there for won't have it removed.
 
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/9665a610-9b85-4c01-ab85-08e0818c2de4" /> Spicy Beef Kabob
