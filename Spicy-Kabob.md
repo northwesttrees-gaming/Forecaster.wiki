@@ -18,6 +18,9 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is always edible? | False |
 | Eating item result | minecraft:stick |
 
+### Mod Support
+- Item tag: `forecaster:spicy_beef_kabob`
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/d7e24646-cc06-445f-8d5b-8163fdfeaf80" /> Spicy Chicken Kabob
 - Crafted at the crafting table.
 - Requires 1 [chili pepper]() and 1 [cooked kabob](https://github.com/northwesttrees-gaming/Forecaster/wiki/Cooked-Kabob) of the same meat type.
@@ -34,6 +37,9 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is meat item? | True |
 | Is always edible? | False |
 | Eating item result | minecraft:stick |
+
+### Mod Support
+- Item tag: `forecaster:spicy_chicken_kabob`
 
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/5fd3b512-3bb5-4038-bbf7-15664eef4421" /> Spicy Mutton Kabob
 - Crafted at the crafting table.
@@ -52,6 +58,9 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is always edible? | False |
 | Eating item result | minecraft:stick |
 
+### Mod Support
+- Item tag: `forecaster:spicy_mutton_kabob`
+
 # <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/c49f9397-8fae-45c6-8b92-faf5c5095cf4" /> Spicy Pork Kabob
 - Crafted at the crafting table.
 - Requires 1 [chili pepper]() and 1 [cooked kabob](https://github.com/northwesttrees-gaming/Forecaster/wiki/Cooked-Kabob) of the same meat type.
@@ -68,3 +77,6 @@ This is a type of [food item](https://github.com/northwesttrees-gaming/Forecaste
 | Is meat item? | True |
 | Is always edible? | False |
 | Eating item result | minecraft:stick |
+
+### Mod Support
+- Item tag: `forecaster:spicy_pork_kabob`
